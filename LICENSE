@@ -1,63 +1,36 @@
-PROPRIETARY SOFTWARE LICENSE — LIMITED TRIAL USE
+BLACKICE-deltA-Secure-Windows-Firewall
+Proprietary Freeware License – Private Use Only
 
-Copyright (c) 2026 Malte Speck
+Copyright (c) 2026 Malte Speck (JeromeX).
+All rights reserved.
 
-BlackIce Δ / BlackIce FW, including its application, user interface designs,
-documentation, images, branding and related materials (the "Software"), is
-proprietary software. All rights are reserved except for the limited trial
-permission expressly stated below.
+1. Private Use
+Permission is granted to install and use the software
+free of charge for personal, non-commercial purposes only.
 
-1. Limited trial permission for official binaries
+2. Commercial Use
+Commercial, professional, business and organizational
+use is prohibited without prior written permission.
 
-   A person who downloads an official BlackIce EN or DE executable installer
-   attached by the rights holder to an official GitHub Release is granted a
-   limited, personal, non-exclusive, non-transferable and revocable permission
-   to install and execute that binary solely for evaluation during a valid
-   7-day or 30-day BlackIce trial, as applicable and as enforced by the
-   Software's trial activation mechanism.
+3. Closed Source
+The proprietary software is closed-source.
+No right to access the proprietary source code is granted.
+The software is not licensed as open-source software.
 
-   This permission applies only to the official unmodified binaries and does
-   not grant rights to source code, internal tools or any other materials.
+4. Restrictions
+Modification, redistribution, resale, sublicensing and
+reverse engineering of proprietary components are prohibited
+except where expressly permitted by applicable law.
 
-2. Restrictions
+5. Third-Party Components
+Third-party components remain subject to their respective
+licenses. Previously validly granted rights remain unaffected.
 
-   Except for the limited trial permission above, you may not copy, modify,
-   adapt, reverse engineer, decompile, disassemble, redistribute, sublicense,
-   publish, sell, rent, host or create derivative works from the Software,
-   except to the extent a restriction is prohibited by applicable law.
+6. Warranty and Liability
+The software is provided AS IS, without warranty,
+to the extent permitted by applicable law.
+Mandatory statutory rights remain unaffected.
 
-   You may not remove copyright, trademark or proprietary notices, bypass
-   trial restrictions, or share, transfer or resell a trial license or
-   activation token.
-
-3. No source-code or administration-tool license
-
-   No source code, build tools, private signing material or internal
-   administration utilities are licensed or distributed through this
-   repository. The separate internal administration tools are not part of
-   the public BlackIce trial.
-
-4. Trial and paid terms
-
-   The public trial options announced for this release are 7 days and 30 days
-   for both the English and German client editions. Paid options of €25, €45
-   and €100 are not yet released and are not currently available for purchase.
-   Any later commercial terms require a separate announcement or agreement.
-
-5. Third-party components
-
-   Third-party libraries and components remain subject to their own license
-   terms. This notice does not replace or override those licenses. Applicable
-   third-party notices must be retained.
-
-6. No warranty
-
-   To the maximum extent permitted by applicable law, the Software is
-   provided "AS IS", without warranties or conditions of any kind. Nothing in
-   this notice excludes liability that cannot lawfully be excluded.
-
-7. Reservation of rights
-
-   All rights not expressly granted above are reserved by the legal copyright
-   holder. Viewing or downloading this repository does not grant any other
-   permission to use, copy, modify or distribute the Software.
+7. Contact
+https://github.com/JeromeX
+https://meerheimatliebe.de

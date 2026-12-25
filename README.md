@@ -1,3 +1,23 @@
+<!-- JEROMEX-LICENSE-START -->
+<div align="center">
+
+![Closed Source](https://img.shields.io/badge/Source-Closed-e11d48?style=for-the-badge)
+![Private Use](https://img.shields.io/badge/License-Private_Use_Only-0891b2?style=for-the-badge)
+![Freeware](https://img.shields.io/badge/Price-Freeware-16a34a?style=for-the-badge)
+![Commercial Use](https://img.shields.io/badge/Commercial_Use-Prohibited-dc2626?style=for-the-badge)
+
+**Proprietary Software · Free for private use only**
+
+Kostenlose Privatnutzung · Keine kommerzielle Nutzung · Closed Source
+
+[License / Lizenz](LICENSE)
+
+Copyright © 2026 Malte Speck (JeromeX)
+
+</div>
+
+<!-- JEROMEX-LICENSE-END -->
+
 # BlackIce Δ
 
 <div align="center">
